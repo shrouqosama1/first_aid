@@ -1,0 +1,31 @@
+name: first_aid_starter
+description: First aid guide app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.14.0'
+
+dependencies:
+  dio: ^5.11.1
+  equatable: ^3.0.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.4
+  hive_ce: ^2.25.0
+  hive_ce_flutter: ^2.6.2
+  url_launcher: ^6.3.3
+
+  material_ui: ^1.14.0
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/
+    - assets/images/
+    - assets/images/first_aid/

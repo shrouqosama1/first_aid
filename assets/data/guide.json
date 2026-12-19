@@ -1,0 +1,173 @@
+
+{
+  "version": 7,
+  "topics": [
+    {
+      "id": "cpr",
+      "category": "Emergency",
+      "title": "CPR (adult)",
+      "symptoms": [
+        "The person is unresponsive.",
+        "The person is not breathing normally or is only gasping."
+      ],
+      "steps": [
+        "Check that the area is safe before approaching.",
+        "Tap the person's shoulders and shout to check for a response.",
+        "If there is no response and the person is not breathing normally, call Egypt Ambulance (123) immediately.",
+        "Put your phone on speaker and follow the emergency operator's instructions.",
+        "Ask someone to bring an AED (defibrillator) if one is available.",
+        "Start CPR by following the operator's instructions and continue until help arrives or the person shows signs of recovery."
+      ],
+      "warnings": [
+        "These instructions are for adults. CPR for children and babies is different.",
+        "Do not delay calling emergency services.",
+        "Use an AED as soon as it is available and follow its voice instructions."
+      ],
+      
+      "whatNotToDo": [
+        "Do not leave the person alone if someone else can assist.",
+        "Do not waste time looking for a pulse if you are not trained.",
+        "Do not stop CPR unnecessarily."
+      ],
+      "whenToCallAmbulance": "Call 123 immediately if an adult is unresponsive and is not breathing normally.",
+      "image": "assets/images/first_aid/cpr.png",
+      "videoUrl": "https://www.redcross.org.uk/first-aid/learn-first-aid/unresponsive-and-not-breathing",
+      "source": "Resuscitation Council UK - Adult Basic Life Support"
+    },
+    {
+      "id": "choking",
+      "category": "Emergency",
+      "title": "Choking (over 1 year old)",
+      "symptoms": [
+        "Difficulty breathing.",
+        "Unable to speak, cough effectively, or breathe.",
+        "Clutching the throat.",
+        "Skin or lips may become blue or grey."
+      ],
+      "steps": [
+        "Ask the person if they are choking and check whether they can cough or speak.",
+        "If they can cough effectively, encourage them to keep coughing.",
+        "If they cannot breathe, speak, or cough effectively, treat it as a severe emergency.",
+        "Call Egypt Ambulance (123) or ask someone nearby to call.",
+        "Follow the emergency operator's instructions and seek immediate medical help."
+      ],
+      "warnings": [
+        "These instructions apply to children over one year old and adults.",
+        "Choking in babies under one year requires a different first-aid approach.",
+        "A person may need medical assessment even if the blockage appears to clear."
+      ],
+      "whatNotToDo": [
+        "Do not give the person food or drink.",
+        "Do not perform a blind finger sweep inside the mouth.",
+        "Do not delay emergency help if the person cannot breathe."
+      ],
+      "whenToCallAmbulance": "Call 123 immediately if the person cannot breathe, speak, or cough effectively, or becomes unresponsive.",
+      "image": "assets/images/first_aid/choking.png",
+      "videoUrl": "https://www.youtube.com/watch?v=ewmbiHraztk",
+      "source": "British Red Cross - Choking"
+    },
+    {
+      "id": "burns",
+      "category": "Injuries",
+      "title": "Burns and scalds",
+      "symptoms": [
+        "Red, painful, or swollen skin.",
+        "Blisters may appear.",
+        "Severe burns may cause white, brown, or charred skin.",
+        "Deep burns may be less painful because of nerve damage."
+      ],
+      "steps": [
+        "Move the person away from the source of the burn if it is safe to do so.",
+        "Cool the burn under cool running water for 20 minutes.",
+        "Remove nearby jewellery or loose clothing before swelling develops, but do not pull away anything stuck to the skin.",
+        "After cooling, loosely cover the burn with a clean, non-fluffy dressing or cling film.",
+        "Seek medical advice for burns that are large, deep, or affect sensitive areas."
+      ],
+      "warnings": [
+        "Large, deep, chemical, or electrical burns need urgent medical assessment.",
+        "Keep the rest of the person warm while cooling the burned area.",
+        "Burns to the face, hands, feet, or genitals need medical attention."
+      ],
+      "whatNotToDo": [
+        "Do not apply ice or iced water.",
+        "Do not apply butter, toothpaste, oils, or creams.",
+        "Do not burst blisters.",
+        "Do not remove clothing stuck to the burn."
+      ],
+      "whenToCallAmbulance": "Call 123 for severe, extensive, deep, chemical, or electrical burns, or if the person has difficulty breathing or shows signs of shock.",
+      "image": "assets/images/first_aid/burns.png",
+      "videoUrl": "https://www.redcross.org.uk/first-aid/learn-first-aid/burns",
+      "source": "NHS - Burns and scalds"
+    },
+    {
+      "id": "bleeding",
+      "category": "Injuries",
+      "title": "Severe bleeding",
+      "symptoms": [
+        "Blood flowing heavily from a wound.",
+        "Bleeding that does not stop.",
+        "The person may feel weak, dizzy, or faint.",
+        "Pale, cold, or clammy skin may indicate shock."
+      ],
+      "steps": [
+        "Make sure the area is safe and protect yourself from contact with blood using gloves or a suitable barrier if available.",
+        "Call Egypt Ambulance (123) immediately for severe bleeding.",
+        "Apply firm, direct pressure to the wound using a clean dressing or cloth.",
+        "If blood soaks through, keep pressure on the wound and add another dressing on top.",
+        "Keep the person still and warm while waiting for emergency help.",
+        "Follow the emergency operator's instructions."
+      ],
+      "warnings": [
+        "Severe bleeding is a life-threatening emergency.",
+        "If an object is embedded in the wound, apply pressure around it rather than directly on it.",
+        "Do not delay emergency assistance."
+      ],
+      "whatNotToDo": [
+        "Do not remove an object embedded in the wound.",
+        "Do not repeatedly lift the dressing to check the wound.",
+        "Do not wash a wound that is bleeding heavily.",
+        "Do not give the person food or drink."
+      ],
+      "whenToCallAmbulance": "Call 123 immediately for heavy, uncontrolled, or life-threatening bleeding.",
+      "image": "assets/images/first_aid/bleeding.png",
+     "videoUrl": "https://www.youtube.com/watch?v=i-NfLrppr9g",
+      "source": "British Red Cross - Severe bleeding"
+    },
+    {
+      "id": "car_crash",
+      "category": "Emergency",
+      "title": "Car crash",
+      "symptoms": [
+        "Visible injuries or bleeding.",
+        "Neck, back, or head pain.",
+        "Difficulty breathing.",
+        "Confusion, dizziness, or loss of consciousness.",
+        "The person may be in shock."
+      ],
+      "steps": [
+        "Check the scene for danger before approaching, including traffic, fire, and leaking fuel.",
+        "Call Egypt Ambulance (123) and give the location and number of people involved.",
+        "Do not move injured people unless there is immediate danger.",
+        "If it is safe, reassure the injured person and keep them still.",
+        "Control severe bleeding with direct pressure if safe to do so.",
+        "Monitor the person's breathing and responsiveness while waiting for emergency services.",
+        "Follow the emergency operator's instructions."
+      ],
+      "warnings": [
+        "A person may have serious internal injuries even if no injury is visible.",
+        "Head, neck, and spinal injuries require special care.",
+        "Do not put yourself in danger while trying to help."
+      ],
+      "whatNotToDo": [
+        "Do not move an injured person unless there is immediate danger.",
+        "Do not remove a motorcyclist's helmet.",
+        "Do not give injured people food or drink.",
+        "Do not put yourself in the path of traffic or other hazards."
+      ],
+      "whenToCallAmbulance": "Call 123 after a serious crash, or whenever anyone is injured, unconscious, bleeding heavily, or having difficulty breathing.",
+      "image": "assets/images/first_aid/car_crash.png",
+      "videoUrl": "https://www.youtube.com/watch?v=DNY9U5ZST-U",
+      "source": "British Red Cross - First Aid and Road Safety"
+    }
+  ]
+}

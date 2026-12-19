@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1",
+    "version": 3,
+    "topics": [
+      {
+        "id": "cpr",
+        "category": "Life-threatening",
+        "title": "CPR (adult)",
+        "steps": [
+          "Check for danger, then tap the shoulders and shout to see if the person responds.",
+          "If there is no response, call 123 at once and put the phone on speaker.",
+          "Send someone to fetch a defibrillator (AED) if one is available. Do not leave the person to search for it.",
+          "Open the airway by tilting the head back and lifting the chin, then check breathing for no more than 10 seconds. Gasping is not normal breathing.",
+          "If not breathing normally, put your hands in the centre of the chest, keep your arms straight and push down 5 to 6 cm, 100 to 120 times a minute. Let the chest rise after each push.",
+          "If trained and willing, give 2 rescue breaths after every 30 pushes. If not, keep pushing without stopping.",
+          "Switch on the AED as soon as it arrives and follow its voice instructions.",
+          "Continue until help takes over, the person starts breathing normally, or you cannot go on."
+        ],
+        "warnings": [
+          "These steps are for adults. Children and babies need a different method.",
+          "Do not delay compressions."
+        ],
+        "whenToCallAmbulance": "Immediately for anyone who is unresponsive.",
+        "image": "",
+        "source": "Resuscitation Council UK Guidelines 2025"
+      },
+      {
+        "id": "choking",
+        "category": "Life-threatening",
+        "title": "Choking (over 1 year old)",
+        "steps": [
+          "Ask if they are choking. If they can cough, speak or breathe, encourage them to keep coughing.",
+          "If the cough is weak or they cannot speak or breathe, support the chest, bend them forward and give up to 5 firm blows between the shoulder blades with the heel of your hand. Use less force for a small child.",
+          "If still blocked, stand behind them, place a fist between the navel and the breastbone, hold it with your other hand and pull sharply inwards and upwards, up to 5 times.",
+          "Keep alternating 5 back blows and 5 thrusts until the object comes out or help arrives.",
+          "If they become unresponsive, start CPR."
+        ],
+        "warnings": [
+          "Baby under 1 year: never use abdominal thrusts. Give up to 5 back blows with the baby face down and head low, then up to 5 chest thrusts, and alternate.",
+          "Pregnant, or you cannot reach around them: use chest thrusts instead of abdominal thrusts.",
+          "Do not put your fingers blindly into the mouth.",
+          "Anyone given abdominal thrusts must be checked by a doctor."
+        ],
+        "whenToCallAmbulance": "If the first back blows do not clear it, or if they become unresponsive.",
+        "image": "",
+        "source": "Resuscitation Council UK 2025; British Red Cross; NHS"
+      },
+      {
+        "id": "burns",
+        "category": "Injuries",
+        "title": "Burns and scalds",
+        "steps": [
+          "Move the person away from the heat without putting yourself in danger.",
+          "Cool the burn under cool running water for 20 minutes, as soon as possible.",
+          "While cooling, gently remove clothing and jewellery near the burn unless stuck to the skin.",
+          "Cover loosely with cling film or a clean, non-fluffy cloth.",
+          "Keep the rest of the person warm."
+        ],
+        "warnings": [
+          "No ice, butter, toothpaste or creams.",
+          "Do not burst blisters.",
+          "Electrical burn: switch off the power before touching the person."
+        ],
+        "whenToCallAmbulance": "Large or deep burns; burns to the face or genitals; chemical or electrical burns; or breathing difficulty. Get medical advice for any burn on a baby or child.",
+        "image": "",
+        "source": "NHS; British Red Cross"
+      },
+      {
+        "id": "bleeding",
+        "category": "Injuries",
+        "title": "Severe bleeding",
+        "steps": [
+          "Wear gloves or use a clean barrier if you can.",
+          "Press firmly and directly on the wound with a clean cloth or dressing.",
+          "Call 123, or ask someone else to, while you keep pressing.",
+          "Help the person lie down and keep them warm.",
+          "Secure the dressing with a firm bandage. If blood comes through, keep pressing firmly until help arrives.",
+          "If they become unresponsive and are not breathing normally, start CPR."
+        ],
+        "warnings": [
+          "Do not pull out an object stuck in the wound. Press on both sides of it and pad around it.",
+          "Give nothing to eat or drink.",
+          "Use a tourniquet only for life-threatening limb bleeding that pressure cannot control, ideally if trained."
+        ],
+        "whenToCallAmbulance": "Any heavy bleeding, bleeding that does not stop with pressure, or an object in the wound.",
+        "image": "",
+        "source": "St John Ambulance; British Red Cross; NHS"
+      },
+      {
+        "id": "car_crash",
+        "category": "Emergencies",
+        "title": "Car crash",
+        "steps": [
+          "Stop safely away from the crash, turn on hazard lights and wear a reflective vest if you have one.",
+          "Check for traffic, fire, smoke and leaking fuel. Do not approach if it is unsafe.",
+          "Call 123 and give the exact location, number of injured and their condition. Call 180 for fire and 122 for police.",
+          "Turn off vehicle engines if it is safe, and ask others to warn approaching traffic.",
+          "Help the most serious first: anyone not breathing or bleeding heavily.",
+          "Keep injured people still, support the head and neck, and reassure them until help arrives."
+        ],
+        "warnings": [
+          "Do not move an injured person unless there is immediate danger or it is needed for CPR.",
+          "Do not remove a motorcycle helmet unless essential for breathing or CPR."
+        ],
+        "whenToCallAmbulance": "For any crash where someone is hurt or trapped.",
+        "image": "",
+        "source": "St John Ambulance; UK road first aid guidance"
+      }
+    ]
+  }
+]

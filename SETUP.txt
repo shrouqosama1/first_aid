@@ -1,0 +1,19 @@
+1. flutter create first_aid_app
+2. Copy lib/ and assets/ from this zip into it (replace lib/main.dart).
+   Delete test/widget_test.dart.
+3. cd first_aid_app
+   flutter pub add flutter_bloc equatable hive_ce hive_ce_flutter dio url_launcher
+4. pubspec.yaml, under "flutter:":
+     assets:
+       - assets/data/
+5. android/app/src/main/AndroidManifest.xml, directly inside <manifest>:
+     <uses-permission android:name="android.permission.INTERNET"/>
+     <queries>
+       <intent>
+         <action android:name="android.intent.action.DIAL"/>
+         <data android:scheme="tel"/>
+       </intent>
+     </queries>
+6. flutter run
+7. git init && git add . && git commit -m "Project setup" && git branch -M main
+   Add your GitHub remote, push, then: git checkout -b dev && git push -u origin dev
